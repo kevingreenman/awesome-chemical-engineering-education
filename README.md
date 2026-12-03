@@ -111,6 +111,7 @@ Please be respectful of the people who have created these resources. If you want
 * [Process Dynamics Engine](https://github.com/OpenChemE/Process-Dynamics-Engine) - online, real-time simulator for process control models described by transfer functions or state space representations.
 * [pychemqt](https://github.com/jjgomera/pychemqt) - free software tool for calculation and design of unit operations in chemical engineering.
 * [Reaction Mechanism Generator (RMG)](https://github.com/ReactionMechanismGenerator) - automatic chemical reaction mechanism generation.
+* [safetycodeprep-trade-formulas](https://github.com/bianhai-111/safetycodeprep-trade-formulas) - Zero-dependency MIT Python and Node.js engineering formula library for ASHRAE R-717 ammonia saturation P-T interpolation, superheat/subcooling, PSIA compression ratio, and ASME boiler steam/head calculations.
 
 ## Journals
 
