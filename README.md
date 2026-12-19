@@ -101,6 +101,7 @@ Please be respectful of the people who have created these resources. If you want
 * [Open ChemE](https://opencheme.github.io/) - open resources compiled at the University of British Columbia.
 * [TeachOpenCADD](https://projects.volkamerlab.org/teachopencadd/index.html) - a teaching platform for computer-aided drug design by the Volkamer Lab.
 * [Visual Encyclopedia of Chemical Engineering Equipment](https://encyclopedia.che.engin.umich.edu/) - from the University of Michigan. Articles, photographs, drawings, animations, and videos that demonstrate what equipment looks like and how it works.
+* [WorksheetMaker STEM Graph Paper](https://worksheetmaker.app/graph-paper-printable/semi-log) - free no-login browser generator for 4-cycle semi-log graph paper, 1/4-inch [hexagonal organic chemistry paper](https://worksheetmaker.app/graph-paper-printable/hexagon), and a ruler-verifiable 1.00-inch (25.4 mm) print scale calibration sheet (CC BY-NC 4.0 printable PDF pack on [GitHub](https://github.com/123mason123/k5-free-printable-worksheets)).
 
 ## Software and Packages
 
