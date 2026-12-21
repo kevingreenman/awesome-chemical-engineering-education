@@ -139,6 +139,7 @@ People and organizations on GitHub who have multiple repositories related to che
 
 * [Teaching and Learning with Jupyter](https://jupyter4edu.github.io/jupyter-edu-book/)
 * [nbgrader](https://github.com/jupyter/nbgrader) - A system for assigning and grading Jupyter notebooks.
+* [LearnX](https://learnx.pro) - AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 
 ## Miscellaneous
 
