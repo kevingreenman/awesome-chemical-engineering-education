@@ -99,6 +99,7 @@ Please be respectful of the people who have created these resources. If you want
 * [Learning Chemical Engineering](https://learnche.org/) - by Kevin Dunn, former professor at McMaster University.
 * [MATLAB Start to Finish](https://jacksonburns.github.io/MATLAB-Start-to-Finish/) - MATLAB-focused primer for undergraduate thermodynamics students by Jackson Burns and contributors.
 * [Open ChemE](https://opencheme.github.io/) - open resources compiled at the University of British Columbia.
+* [SeqChem](https://seqandchem.com) - free browser-based chemistry and bioinformatics tools for chemical format conversion, molecular property calculation, 2D depiction, 3D structure visualisation, and sequence checks such as translation and molecular weight.
 * [TeachOpenCADD](https://projects.volkamerlab.org/teachopencadd/index.html) - a teaching platform for computer-aided drug design by the Volkamer Lab.
 * [Visual Encyclopedia of Chemical Engineering Equipment](https://encyclopedia.che.engin.umich.edu/) - from the University of Michigan. Articles, photographs, drawings, animations, and videos that demonstrate what equipment looks like and how it works.
 
