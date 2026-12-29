@@ -111,7 +111,7 @@ Please be respectful of the people who have created these resources. If you want
 * [Process Dynamics Engine](https://github.com/OpenChemE/Process-Dynamics-Engine) - online, real-time simulator for process control models described by transfer functions or state space representations.
 * [pychemqt](https://github.com/jjgomera/pychemqt) - free software tool for calculation and design of unit operations in chemical engineering.
 * [Reaction Mechanism Generator (RMG)](https://github.com/ReactionMechanismGenerator) - automatic chemical reaction mechanism generation.
-undefined
+* [StreamWalk](https://github.com/4onv/streamwalk) - interactive mass balance worksheet with a [recycle example](https://4onv.github.io/streamwalk/) where two equipment balances disagree even though total flow in equals total flow out.
 
 ## Journals
 
