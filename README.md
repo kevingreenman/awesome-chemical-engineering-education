@@ -2,7 +2,9 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 
-A curated list of online chemical engineering education resources, with an emphasis on materials that are free and open source and that include a significant computational component (e.g., Python, MATLAB, etc.). Please [contribute](CONTRIBUTING.md)!
+A curated list of online chemical engineering education resources, with an emphasis on materials that are free and open source and that include a significant computational component (e.g., Python, MATLAB, etc.). Suggestions are welcome, but please read the [contribution guidelines](CONTRIBUTING.md) first.
+
+A listing is not an endorsement. The linked resources are created and hosted by third parties and have not been audited. Use them at your own discretion, and please [open an issue](https://github.com/kevingreenman/awesome-chemical-engineering-education/issues) if you find one that is broken, misleading, or unsafe.
 
 ## Contents
 
