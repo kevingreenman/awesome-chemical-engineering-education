@@ -48,7 +48,7 @@ You may submit your own work, including work you made as a student or without an
 * **Say that it is yours.** State your relationship to the resource in the PR. Undisclosed self-promotion will be closed.
 * **Say who you are.** Give your name and your institution or employer (if any), with a link that lets me confirm it, such as a faculty or lab page, ORCID, or Google Scholar profile.
 * **It has been public for at least 3 months** and shows signs of maintenance over that time (for example, commit history or dated releases).
-* **Someone other than you has used it.** Give evidence, such as a course that used it, a publication, or public feedback from instructors or students.
+* **Someone other than you has used it.** Give evidence, such as a course that used it, a publication, or public feedback from instructors or students. Previous use in a course is not strictly required. For open source projects, an active repository with a meaningful number of GitHub stars, forks, or issues from other people also counts.
 * **The source is public** for software, calculators, and web apps, so that others can check how the results are computed.
 * **You have checked the technical content.** Equations, property data, and worked examples must be correct, and data sources must be cited.
 
