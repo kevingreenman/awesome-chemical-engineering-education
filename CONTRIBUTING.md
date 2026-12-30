@@ -59,7 +59,7 @@ If your project is new, wait until it meets these requirements and then submit i
 * Resources that were generated mostly by AI and have not been reviewed and tested by a person with relevant expertise.
 * New projects with no users and no maintenance history.
 * Sites whose main purpose is advertising, lead generation, affiliate sales, or search traffic.
-* Paid courses and commercial products. (A small number of older entries are exceptions. They are not a precedent.)
+* Paid courses and commercial products. A product with a free tier can be listed if the free tier alone is enough for the educational use, and the entry says what is paid. (A small number of older entries are exceptions. They are not a precedent.)
 * Resources that require creating an account, installing a browser extension, or downloading an executable, unless they come from an established institution such as a university, professional society, or well-known open source project.
 * Links that use URL shorteners, redirects, or tracking parameters.
 * Anything that redistributes copyrighted material without permission (for example, scanned textbooks or solution manuals).
